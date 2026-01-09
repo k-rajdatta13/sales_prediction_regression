@@ -5,8 +5,8 @@ from setuptools import find_package,setup
 setup(
     name='Machine Learning Project - Walmart Sales Prediction',
     version='0.0.1',
-    author='Ashwini Kumar',
-    author_email='ashwini7860786@gmail.com',
+    author='Rajdatta Kohale',
+    author_email='rajdattakohale@gmail.com',
     packages=find_packages(),
     install_requires=[
         'pandas>=1.0.0',
